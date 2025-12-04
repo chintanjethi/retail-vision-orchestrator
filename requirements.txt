@@ -1,0 +1,11 @@
+streamlit
+pandas
+Flask
+requests
+numpy            
+opencv-python-headless    
+Pillow           
+torch            
+ultralytics      # For the YOLO object detection model (detection_service.py)
+transformers     # For the CLIP model used in visual similarity (brand_grouping_service.py)
+scikit-learn     # For DBSCAN clustering (brand_grouping_service.py)
